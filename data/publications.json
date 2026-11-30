@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-23T12:41:41.221225+00:00",
+  "generated_at": "2026-11-30T13:41:33.303848+00:00",
   "orcid": "0000-0002-6574-5308",
   "scope_note": "Records linked to the ORCID iD in ORCID, Crossref, or PubMed; not a definitive bibliography.",
   "source_record_counts_before_deduplication": {
-    "ORCID": 159,
-    "Crossref": 78,
+    "ORCID": 160,
+    "Crossref": 79,
     "PubMed": 30
   },
-  "unique_record_count": 165,
+  "unique_record_count": 167,
   "top_title_terms": [
     {
       "term": "sickle cell disease",
@@ -23,7 +23,7 @@
     },
     {
       "term": "hiv drug resistance",
-      "count": 14
+      "count": 16
     },
     {
       "term": "antibiotics",
@@ -118,6 +118,10 @@
       "count": 6
     },
     {
+      "term": "exploring",
+      "count": 6
+    },
+    {
       "term": "dolutegravir",
       "count": 6
     },
@@ -182,10 +186,6 @@
       "count": 5
     },
     {
-      "term": "exploring",
-      "count": 5
-    },
-    {
       "term": "hydroxyurea",
       "count": 5
     },
@@ -217,11 +217,11 @@
     },
     {
       "term": "HIV",
-      "count": 34
+      "count": 35
     },
     {
       "term": "Dar es Salaam",
-      "count": 20
+      "count": 21
     },
     {
       "term": "Antiretroviral therapy",
@@ -241,7 +241,7 @@
     },
     {
       "term": "HIV drug resistance",
-      "count": 7
+      "count": 8
     },
     {
       "term": "Antibiotic consumption",
@@ -408,8 +408,8 @@
         "Health systems and implementation": 2
       },
       "2026": {
-        "HIV and treatment": 12,
-        "AMR and antibiotic use": 7,
+        "HIV and treatment": 13,
+        "AMR and antibiotic use": 8,
         "Infections and microbiology": 3,
         "Health systems and implementation": 3,
         "Medicines and supply systems": 2,
@@ -845,6 +845,33 @@
       ]
     },
     {
+      "title": "Exploring leverage points for designing effective interventions to prevent HIV drug resistance in Dar es Salaam, Tanzania: a transdisciplinary and systems-based modelling approach",
+      "year": 2026,
+      "journal": "BMJ Global Health",
+      "doi": "10.1136/bmjgh-2024-017398",
+      "pmid": "",
+      "url": "https://doi.org/10.1136/bmjgh-2024-017398",
+      "authors": [
+        "George Msema Bwire",
+        "Beatrice G Aiko",
+        "David T Myemba",
+        "Idda H Mosha",
+        "Ally Mangara",
+        "Janeth P Swai",
+        "Omary Swalehe",
+        "Michael R Jordan",
+        "Japhet Killewo",
+        "Raphael Zozimus Sangeda",
+        "Nico Vandaele",
+        "Anne-Mieke Vandamme",
+        "Catherine Decouttere"
+      ],
+      "type": "journal-article",
+      "sources": [
+        "Crossref"
+      ]
+    },
+    {
       "title": "Efficacy of Antibiotics Against Pseudomonas a eruginosa Isolated from Respiratory Devices in Tanzania",
       "year": 2026,
       "journal": "Medicine and Health Sciences",
@@ -864,6 +891,19 @@
       "type": "journal-article",
       "sources": [
         "Crossref",
+        "ORCID"
+      ]
+    },
+    {
+      "title": "Data and code for: Research performance and citation impact of the Muhimbili University of Health and Allied Sciences, Tanzania, 1990–2025, with output projections to 2035",
+      "year": 2026,
+      "journal": "Zenodo",
+      "doi": "10.5281/zenodo.24634141",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.24634141",
+      "authors": [],
+      "type": "data-set",
+      "sources": [
         "ORCID"
       ]
     },
