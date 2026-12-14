@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T13:26:59.786213+00:00",
+  "generated_at": "2026-12-14T19:15:58.940799+00:00",
   "orcid": "0000-0002-6574-5308",
   "scope_note": "Records linked to the ORCID iD in ORCID, Crossref, or PubMed; not a definitive bibliography.",
   "source_record_counts_before_deduplication": {
-    "ORCID": 161,
+    "ORCID": 163,
     "Crossref": 79,
     "PubMed": 31
   },
-  "unique_record_count": 167,
+  "unique_record_count": 169,
   "top_title_terms": [
     {
       "term": "sickle cell disease",
@@ -897,12 +897,38 @@
       ]
     },
     {
+      "title": "Data and code for: Scopus or OpenAlex for institutional bibliometrics? A paper-by-paper comparison for the Muhimbili University of Health and Allied Sciences, Tanzania, 1990–2025",
+      "year": 2026,
+      "journal": "Zenodo",
+      "doi": "10.5281/zenodo.25004059",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25004059",
+      "authors": [],
+      "type": "data-set",
+      "sources": [
+        "ORCID"
+      ]
+    },
+    {
       "title": "Data and code for: Research performance and citation impact of the Muhimbili University of Health and Allied Sciences, Tanzania, 1990–2025, with output projections to 2035",
       "year": 2026,
       "journal": "Zenodo",
-      "doi": "10.5281/zenodo.24634142",
+      "doi": "10.5281/zenodo.24634141",
       "pmid": "",
-      "url": "https://doi.org/10.5281/zenodo.24634142",
+      "url": "https://doi.org/10.5281/zenodo.24634141",
+      "authors": [],
+      "type": "data-set",
+      "sources": [
+        "ORCID"
+      ]
+    },
+    {
+      "title": "Data and code for: Co-authorship and global collaboration networks of the Muhimbili University of Health and Allied Sciences, Tanzania, 1990–2025: an open bibliometric analysis",
+      "year": 2026,
+      "journal": "Zenodo",
+      "doi": "10.5281/zenodo.24992031",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.24992031",
       "authors": [],
       "type": "data-set",
       "sources": [

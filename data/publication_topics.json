@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "data/publications.json titles",
-  "source_updated_at": "2026-12-07T13:26:59.786213+00:00",
-  "publication_count": 167,
+  "source_updated_at": "2026-12-14T19:15:58.940799+00:00",
+  "publication_count": 169,
   "concept_count": 33,
   "matched_publications": 121,
   "topic_counts": [
@@ -124,18 +124,18 @@
       "publications": 7,
       "record_ids": [
         17,
-        27,
-        28,
-        33,
-        51,
-        72,
-        90
+        29,
+        30,
+        35,
+        53,
+        74,
+        92
       ]
     },
     "Antimicrobial activity": {
       "publications": 1,
       "record_ids": [
-        105
+        107
       ]
     },
     "Antimicrobial resistance": {
@@ -143,8 +143,8 @@
       "record_ids": [
         2,
         13,
-        78,
-        137
+        80,
+        139
       ]
     },
     "Antiretroviral therapy": {
@@ -154,41 +154,41 @@
         5,
         10,
         12,
-        24,
-        34,
-        38,
-        69,
-        106,
-        107,
+        26,
+        36,
+        40,
+        71,
         108,
-        119,
-        134,
-        148,
-        162
+        109,
+        110,
+        121,
+        136,
+        150,
+        164
       ]
     },
     "Bioinformatics": {
       "publications": 4,
       "record_ids": [
-        81,
-        122,
-        136,
-        159
+        83,
+        124,
+        138,
+        161
       ]
     },
     "COVID-19": {
       "publications": 10,
       "record_ids": [
         16,
-        59,
-        62,
-        67,
-        68,
-        72,
-        89,
-        90,
+        61,
+        64,
+        69,
+        70,
+        74,
         91,
-        92
+        92,
+        93,
+        94
       ]
     },
     "Dar es Salaam": {
@@ -196,40 +196,40 @@
       "record_ids": [
         8,
         19,
-        32,
-        37,
-        69,
-        84,
+        34,
+        39,
+        71,
         86,
-        94,
+        88,
         96,
-        97,
         98,
-        102,
-        106,
-        107,
+        99,
+        100,
+        104,
         108,
-        118,
-        139,
-        146,
-        155,
-        158,
-        162
+        109,
+        110,
+        120,
+        141,
+        148,
+        157,
+        160,
+        164
       ]
     },
     "Diabetes mellitus": {
       "publications": 1,
       "record_ids": [
-        34
+        36
       ]
     },
     "Dolutegravir": {
       "publications": 4,
       "record_ids": [
-        22,
         24,
-        84,
-        107
+        26,
+        86,
+        109
       ]
     },
     "Essential medicines": {
@@ -242,24 +242,24 @@
       "publications": 10,
       "record_ids": [
         15,
-        41,
-        57,
-        77,
-        85,
-        93,
-        129,
-        130,
+        43,
+        59,
+        79,
+        87,
+        95,
         131,
-        147
+        132,
+        133,
+        149
       ]
     },
     "Genomic medicine": {
       "publications": 4,
       "record_ids": [
-        42,
-        56,
-        65,
-        76
+        44,
+        58,
+        67,
+        78
       ]
     },
     "HIV": {
@@ -274,32 +274,32 @@
         12,
         18,
         19,
-        22,
         24,
-        34,
-        37,
-        62,
-        69,
-        79,
-        83,
-        84,
+        26,
+        36,
+        39,
+        64,
+        71,
+        81,
+        85,
         86,
-        101,
-        102,
+        88,
         103,
-        106,
-        107,
+        104,
+        105,
         108,
-        116,
+        109,
+        110,
         118,
-        119,
-        134,
-        148,
-        155,
-        160,
-        161,
+        120,
+        121,
+        136,
+        150,
+        157,
         162,
-        166
+        163,
+        164,
+        168
       ]
     },
     "HIV drug resistance": {
@@ -308,21 +308,21 @@
         7,
         11,
         19,
-        103,
-        116,
+        105,
         118,
-        119,
-        134
+        120,
+        121,
+        136
       ]
     },
     "Hydroxyurea": {
       "publications": 5,
       "record_ids": [
-        42,
-        56,
-        63,
+        44,
+        58,
         65,
-        76
+        67,
+        78
       ]
     },
     "Implementation fidelity": {
@@ -337,7 +337,7 @@
         1,
         10,
         18,
-        128
+        130
       ]
     },
     "Machine learning": {
@@ -349,11 +349,11 @@
     "Medical devices": {
       "publications": 5,
       "record_ids": [
-        64,
-        72,
-        90,
-        114,
-        115
+        66,
+        74,
+        92,
+        116,
+        117
       ]
     },
     "Medication adherence": {
@@ -361,101 +361,101 @@
       "record_ids": [
         12,
         18,
-        160
+        162
       ]
     },
     "Medicinal plants": {
       "publications": 1,
       "record_ids": [
-        44
+        46
       ]
     },
     "Muhimbili National Hospital": {
       "publications": 5,
       "record_ids": [
-        34,
-        94,
-        149,
-        150,
-        153
+        36,
+        96,
+        151,
+        152,
+        155
       ]
     },
     "Quality of life": {
       "publications": 2,
       "record_ids": [
         16,
-        37
+        39
       ]
     },
     "Sickle cell disease": {
       "publications": 43,
       "record_ids": [
-        30,
-        31,
-        41,
-        42,
-        45,
-        57,
-        58,
+        32,
+        33,
+        43,
+        44,
+        47,
+        59,
         60,
-        61,
+        62,
         63,
         65,
-        73,
-        77,
-        81,
-        82,
-        87,
-        88,
-        93,
+        67,
+        75,
+        79,
+        83,
+        84,
+        89,
+        90,
         95,
-        99,
-        100,
-        104,
-        109,
+        97,
+        101,
+        102,
+        106,
         111,
-        117,
-        123,
+        113,
+        119,
         125,
-        128,
-        129,
+        127,
         130,
         131,
         132,
-        135,
-        138,
-        139,
+        133,
+        134,
+        137,
         140,
-        145,
+        141,
+        142,
         147,
         149,
-        150,
         151,
+        152,
         153,
-        157
+        155,
+        159
       ]
     },
     "Supply chain": {
       "publications": 2,
       "record_ids": [
-        91,
-        92
+        93,
+        94
       ]
     },
     "Tuberculosis": {
       "publications": 1,
       "record_ids": [
-        80
+        82
       ]
     },
     "Viral load": {
       "publications": 5,
       "record_ids": [
         3,
-        22,
         24,
-        86,
-        102
+        26,
+        88,
+        104
       ]
     },
     "Viral suppression": {
@@ -463,12 +463,12 @@
       "record_ids": [
         3,
         12,
-        22,
         24,
-        83,
-        84,
+        26,
+        85,
         86,
-        102
+        88,
+        104
       ]
     }
   },
@@ -668,13 +668,27 @@
     },
     {
       "id": 21,
-      "title": "Data and code for: Research performance and citation impact of the Muhimbili University of Health and Allied Sciences, Tanzania, 1990–2025, with output projections to 2035",
+      "title": "Data and code for: Scopus or OpenAlex for institutional bibliometrics? A paper-by-paper comparison for the Muhimbili University of Health and Allied Sciences, Tanzania, 1990–2025",
       "year": 2026,
-      "doi": "10.5281/zenodo.24634142",
+      "doi": "10.5281/zenodo.25004059",
       "topics": []
     },
     {
       "id": 22,
+      "title": "Data and code for: Research performance and citation impact of the Muhimbili University of Health and Allied Sciences, Tanzania, 1990–2025, with output projections to 2035",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24634141",
+      "topics": []
+    },
+    {
+      "id": 23,
+      "title": "Data and code for: Co-authorship and global collaboration networks of the Muhimbili University of Health and Allied Sciences, Tanzania, 1990–2025: an open bibliometric analysis",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24992031",
+      "topics": []
+    },
+    {
+      "id": 24,
       "title": "Comparative 48-Week Viral Load Suppression across Antiretroviral Initiation Regimens: Dolutegravir versus Non-Dolutegravir among People Living with HIV in Tanzania",
       "year": 2026,
       "doi": "10.64898/2026.03.19.26348839",
@@ -686,14 +700,14 @@
       ]
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "Baseline Clearance and Early Troughs Identify Candidates for Early Therapeutic Drug Monitoring During Infliximab Induction in Inflammatory Bowel Disease",
       "year": 2026,
       "doi": "10.1111/apt.71062",
       "topics": []
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "Association of baseline advanced HIV disease and dolutegravir versus non-dolutegravir regimen status with viral load suppression among patients on antiretroviral therapy in Tanzania",
       "year": 2026,
       "doi": "10.64898/2026.03.19.26348804",
@@ -706,21 +720,21 @@
       ]
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "Antibiotic price formulation in Tanzania: evidence from national regulatory import permit data 2010-2016",
       "year": 2026,
       "doi": "10.64898/2026.03.05.26347741",
       "topics": []
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "Utilisation Patterns of Cardiovascular Medicines Among Outpatients at a Tertiary Cardiac Institute in Tanzania (2017-2022)",
       "year": 2025,
       "doi": "10.64898/2025.11.30.25341295",
       "topics": []
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "Trends in antibiotic use among cardiovascular heart disease inpatients at the Jakaya Kikwete Cardiac Institute in Tanzania from 2016 to 2022",
       "year": 2025,
       "doi": "10.1017/ash.2025.10241",
@@ -729,7 +743,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "Trends in Antibiotic Use among Cardiovascular Heart Disease Inpatients at the Jakaya Kikwete Cardiac Institute in Tanzania from 2016 to 2022",
       "year": 2025,
       "doi": "10.1101/2025.09.24.25336595",
@@ -738,14 +752,14 @@
       ]
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "The importance of funding and investment to strengthen data science in Africa",
       "year": 2025,
       "doi": "10.1038/s43856-025-01001-7",
       "topics": []
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "Strengthening global partnerships for sustainable sickle cell disease care: insights from SickleInAfrica at the 77th United Nations General Assembly and the US-Africa Leaders' Summit.",
       "year": 2025,
       "doi": "10.1136/bmjgh-2024-017154",
@@ -754,7 +768,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "Sickle Cell Disease in Africa: SickleInAfrica Registry in Ghana, Nigeria and Tanzania.",
       "year": 2025,
       "doi": "10.1002/jha2.70044",
@@ -763,7 +777,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "Seroprevalence and Determinants of SARS-Cov-2 Antibodies Among Healthcare Workers in Dar es Salaam, Tanzania",
       "year": 2025,
       "doi": "10.1101/2025.02.12.25322138",
@@ -772,7 +786,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "Regional variations in Antibiotic Consumption in Tanzania: A Geospatial Analysis of eLMIS Data for Targeted Stewardship",
       "year": 2025,
       "doi": "10.1101/2025.10.22.25338546",
@@ -781,7 +795,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "Prevalence of Diabetes Mellitus Among People Living With HIV and Receiving Antiretroviral Therapy at Muhimbili National Hospital in Tanzania.",
       "year": 2025,
       "doi": "10.7759/cureus.96800",
@@ -793,21 +807,21 @@
       ]
     },
     {
-      "id": 35,
+      "id": 37,
       "title": "Pharmacoepidemiology of Cardiovascular Medicines Used Among Inpatients at a Tertiary Care Hospital in Tanzania, 2016-2022",
       "year": 2025,
       "doi": "10.64898/2025.11.30.25341284",
       "topics": []
     },
     {
-      "id": 36,
+      "id": 38,
       "title": "Optimising healthcare workforce training and deployment: qualitative experiences from stakeholders in Tanzania",
       "year": 2025,
       "doi": "10.1136/bmjopen-2024-092537",
       "topics": []
     },
     {
-      "id": 37,
+      "id": 39,
       "title": "Impact of HIV-related stigma on quality of life among people with HIV: evidence from Dar es Salaam, Tanzania.",
       "year": 2025,
       "doi": "10.1080/09540121.2025.2581203",
@@ -818,7 +832,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 40,
       "title": "Geospatial Quantification of Antiretroviral Therapy Consumption in Tanzania (2017-2021) Using the WHO Defined Daily Dose Methodology",
       "year": 2025,
       "doi": "10.64898/2025.12.06.25341745",
@@ -827,21 +841,21 @@
       ]
     },
     {
-      "id": 39,
+      "id": 41,
       "title": "Funding Trends and Gender Disparities in Tanzanian Biomedical Research: Insights From Global Health Funding Databases",
       "year": 2025,
       "doi": "10.7759/cureus.94912",
       "topics": []
     },
     {
-      "id": 40,
+      "id": 42,
       "title": "Factors Influencing Antibiotic Prescribing Decisions among Healthcare Providers in Tanzania: Implications for Antimicrobial Stewardship",
       "year": 2025,
       "doi": "10.4314/wc4d6j52",
       "topics": []
     },
     {
-      "id": 41,
+      "id": 43,
       "title": "FLT1 and other candidate fetal haemoglobin modifying loci in sickle cell disease in African ancestries",
       "year": 2025,
       "doi": "10.1038/s41467-025-57413-5",
@@ -851,7 +865,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 44,
       "title": "Exploring pharmacogenetic factors influencing hydroxyurea response in tanzanian sickle cell disease patients: a genomic medicine approach.",
       "year": 2025,
       "doi": "10.1038/s41397-025-00372-3",
@@ -862,14 +876,14 @@
       ]
     },
     {
-      "id": 43,
+      "id": 45,
       "title": "Experience in the adoption of Research Electronic Data Capture (REDCap) as a tool for medical research in Tanzania",
       "year": 2025,
       "doi": "10.1101/2025.10.25.25338769",
       "topics": []
     },
     {
-      "id": 44,
+      "id": 46,
       "title": "Ethnopharmacological survey and literature verification of medicinal plants used to treat peptic ulcer disease by the indigenous people of the Missenyi and Kyerwa districts in Kagera, Tanzania",
       "year": 2025,
       "doi": "10.1016/j.ctmp.2025.200238",
@@ -878,7 +892,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 47,
       "title": "Early-life clinical and hematological profiles: a comparative study of children with and without sickle cell disease in the first three years of life.",
       "year": 2025,
       "doi": "10.1007/s00277-025-06479-8",
@@ -887,42 +901,42 @@
       ]
     },
     {
-      "id": 46,
+      "id": 48,
       "title": "Diagnosing Burkitt Lymphoma in Sub-Saharan Africa by Sequencing of Circulating Tumor DNA: A Comparative Microcosting Study.",
       "year": 2025,
       "doi": "10.1016/j.vhri.2025.101113",
       "topics": []
     },
     {
-      "id": 47,
+      "id": 49,
       "title": "Challenges of data quality for the management of prostate cancer in Tanzania: A hurdle towards improving the quality of service",
       "year": 2025,
       "doi": "10.1371/journal.pgph.0005579",
       "topics": []
     },
     {
-      "id": 48,
+      "id": 50,
       "title": "Benchmarking Pre-National Action Plan Systemic Antimicrobial Consumption in Tanzania, 1998-2005: A Historical Longitudinal Defined Daily Dose Analysis",
       "year": 2025,
       "doi": "10.7759/cureus.98729",
       "topics": []
     },
     {
-      "id": 49,
+      "id": 51,
       "title": "Barriers and facilitators to the adoption of multiple first-line therapies for management of uncomplicated malaria in Tanzania: a multi-method qualitative study.",
       "year": 2025,
       "doi": "10.1186/s12936-025-05710-1",
       "topics": []
     },
     {
-      "id": 50,
+      "id": 52,
       "title": "Barriers and Facilitators to the Adoption of Multiple First-Line Therapies for Management of Uncomplicated Malaria in Tanzania: A Multi-Method Qualitative Study",
       "year": 2025,
       "doi": "10.21203/rs.3.rs-7711744/v1",
       "topics": []
     },
     {
-      "id": 51,
+      "id": 53,
       "title": "Antibiotic Consumption Patterns among Outpatients at a Cardiac Tertiary Hospital in Tanzania",
       "year": 2025,
       "doi": "10.1101/2025.11.18.25340496",
@@ -931,35 +945,35 @@
       ]
     },
     {
-      "id": 52,
+      "id": 54,
       "title": "A Point Prevalence Survey of antibiotics use patterns at Tanga Regional Referral Hospital in Tanzania",
       "year": 2025,
       "doi": "10.1017/ash.2025.10199",
       "topics": []
     },
     {
-      "id": 53,
+      "id": 55,
       "title": "Utilization Trends of Phosphodiesterase Type-5 Inhibitors for Erectile Dysfunction Between 2019 and 2023 in Tanzania",
       "year": 2024,
       "doi": "10.7759/cureus.58419",
       "topics": []
     },
     {
-      "id": 54,
+      "id": 56,
       "title": "Update on SickleInAfrica: a collaborative and multidimensional approach to conduct research and improve health.",
       "year": 2024,
       "doi": "10.1016/s2352-3026(24)00219-9",
       "topics": []
     },
     {
-      "id": 55,
+      "id": 57,
       "title": "Trends in Utilization of Emergency Contraceptives in Tanzania: A Retrospective Longitudinal Study From 2018 to 2023",
       "year": 2024,
       "doi": "10.7759/cureus.57649",
       "topics": []
     },
     {
-      "id": 56,
+      "id": 58,
       "title": "Towards genomic medicine: a tailored next-generation sequencing panel for hydroxyurea pharmacogenomics in Tanzania.",
       "year": 2024,
       "doi": "10.1186/s12920-024-01924-5",
@@ -969,7 +983,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 59,
       "title": "The genetic dissection of fetal haemoglobin persistence in sickle cell disease in Nigeria",
       "year": 2024,
       "doi": "10.1093/hmg/ddae014",
@@ -979,7 +993,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 60,
       "title": "The epidemiology of very severe anaemia in sickle cell disease in Tanzania: a prospective cohort study",
       "year": 2024,
       "doi": "10.1016/j.eclinm.2024.102839",
@@ -988,7 +1002,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 61,
       "title": "Residual cardiopulmonary manifestations following COVID-19: a Tanzanian ambispective study.",
       "year": 2024,
       "doi": "10.1136/bmjph-2024-002082",
@@ -997,7 +1011,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 62,
       "title": "Prevalence of Urinary Tract Infections and Antibiogram of Bacteria Isolated From Children With Sickle Cell Disease in Tanzania",
       "year": 2024,
       "doi": "10.7759/cureus.58786",
@@ -1006,7 +1020,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 63,
       "title": "Improved Biorepository to Support Sickle Cell Disease Genomics and Clinical Research: A Practical Approach to Link Patient Data and Biospecimens from Muhimbili Sickle Cell Program, Tanzania",
       "year": 2024,
       "doi": "10.1089/bio.2023.0060",
@@ -1015,7 +1029,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 64,
       "title": "Impact of HIV infection on the manifestations and outcomes of COVID-19 in selected tertiary Hospitals in Tanzania",
       "year": 2024,
       "doi": "10.21203/rs.3.rs-3503099/v1",
@@ -1025,7 +1039,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 65,
       "title": "Hydroxyurea mobile directly observed therapy versus standard monitoring in patients with sickle cell anemia: a phase 2 randomized trial",
       "year": 2024,
       "doi": "10.1038/s43856-024-00552-5",
@@ -1035,7 +1049,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 66,
       "title": "Good manufacturing practice inspections conducted by Tanzania medicines and medical devices authority: a comparative study of two fiscal years from 2018 to 2020",
       "year": 2024,
       "doi": "10.1080/20523211.2024.2399722",
@@ -1044,7 +1058,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 67,
       "title": "Exploring Pharmacogenetic Factors Influencing Hydroxyurea Response in Tanzanian Sickle Cell Disease Patients: A Genomic Medicine Approach",
       "year": 2024,
       "doi": "10.1101/2024.05.23.595488",
@@ -1055,14 +1069,14 @@
       ]
     },
     {
-      "id": 66,
+      "id": 68,
       "title": "Comparison of knowledge, attitude, practice and predictors of self-medication with antibiotics among medical and non-medical students in Tanzania",
       "year": 2024,
       "doi": "10.3389/fphar.2023.1301561",
       "topics": []
     },
     {
-      "id": 67,
+      "id": 69,
       "title": "Clinical manifestations and treatment outcomes among hospitalised COVID-19 patients in tertiary hospitals in Tanzania, 2021-2022: a retrospective cohort study",
       "year": 2024,
       "doi": "10.1136/bmjph-2023-000881",
@@ -1071,7 +1085,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 70,
       "title": "Childhood vaccination trends during 2019 to 2022 in Tanzania and the impact of the COVID-19 pandemic",
       "year": 2024,
       "doi": "10.1080/21645515.2024.2356342",
@@ -1080,7 +1094,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 71,
       "title": "Barriers and Enablers to Retention in HIV Care and Adherence to Antiretroviral Therapy: Evidence from Dar es Salaam, Tanzania.",
       "year": 2024,
       "doi": "10.2147/hiv.s458545",
@@ -1091,21 +1105,21 @@
       ]
     },
     {
-      "id": 70,
+      "id": 72,
       "title": "Assessment of Antibiotics Resistance from Isolates Responsible for UTI in Four Regional Referral Hospitals in Tanzania.",
       "year": 2024,
       "doi": "10.1099/acmi.0.000905.v1",
       "topics": []
     },
     {
-      "id": 71,
+      "id": 73,
       "title": "Assessment of Antibiotics Resistance from Isolates Responsible for UTI in Four Regional Referral Hospitals in Tanzania",
       "year": 2024,
       "doi": "10.11648/j.ajls.20241206.18",
       "topics": []
     },
     {
-      "id": 72,
+      "id": 74,
       "title": "Antibiotic utilization patterns in Tanzania: a retrospective longitudinal study comparing pre- and intra-COVID-19 pandemic era using Tanzania Medicines and Medical Devices Authority data",
       "year": 2024,
       "doi": "10.1093/jacamr/dlae081",
@@ -1116,7 +1130,7 @@
       ]
     },
     {
-      "id": 73,
+      "id": 75,
       "title": "Acceptability, barriers and facilitators of using dried blood spots-point-of-care testing for sickle cell disease in Africa: an implementation science protocol for a multinational qualitative study.",
       "year": 2024,
       "doi": "10.1136/bmjopen-2024-089056",
@@ -1125,21 +1139,21 @@
       ]
     },
     {
-      "id": 74,
+      "id": 76,
       "title": "A Comprehensive Assessment of Quality of Antimalarial Medicines in Mainland Tanzania:Insights from Five Years of Postmarket Surveillance",
       "year": 2024,
       "doi": "10.4269/ajtmh.24-0145",
       "topics": []
     },
     {
-      "id": 75,
+      "id": 77,
       "title": "A 20-year evidence-based experience of the evolving medicine regulation in Zanzibar",
       "year": 2024,
       "doi": "10.1080/20523211.2024.2421273",
       "topics": []
     },
     {
-      "id": 76,
+      "id": 78,
       "title": "Towards Genomic Medicine: A Tailored Next-Generation Sequencing Panel for Hydroxyurea Pharmacogenomics in Tanzania",
       "year": 2023,
       "doi": "10.21203/rs.3.rs-3235315/v1",
@@ -1149,7 +1163,7 @@
       ]
     },
     {
-      "id": 77,
+      "id": 79,
       "title": "The genetic dissection of fetal haemoglobin persistence in sickle cell disease in Nigeria",
       "year": 2023,
       "doi": "10.1101/2023.05.16.23289851",
@@ -1159,7 +1173,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 80,
       "title": "Prevalence of urinary tract infection and antimicrobial resistance patterns of uropathogens with biofilm forming capacity among outpatients in morogoro, Tanzania: a cross-sectional study",
       "year": 2023,
       "doi": "10.1186/s12879-023-08641-x",
@@ -1168,7 +1182,7 @@
       ]
     },
     {
-      "id": 79,
+      "id": 81,
       "title": "Prevalence and Management of Helminthiasis and Virological Outcomes among HIV Co-infected Under-fives: A Case Study of Mwananyamala Hospital, Tanzania",
       "year": 2023,
       "doi": "10.9734/ajmah/2023/v21i7831",
@@ -1177,7 +1191,7 @@
       ]
     },
     {
-      "id": 80,
+      "id": 82,
       "title": "Placement for transformative clinical trial skills to sustain chain reaction-like model of expanding human capital for accelerating development of safe, efficacious, accessible and affordable anti-tuberculosis",
       "year": 2023,
       "doi": "10.1136/bmjgh-2023-edc.182",
@@ -1186,7 +1200,7 @@
       ]
     },
     {
-      "id": 81,
+      "id": 83,
       "title": "Infrastructure for bioinformatics applications in Tanzania: Lessons from the Sickle Cell Programme",
       "year": 2023,
       "doi": "10.1371/journal.pcbi.1010848",
@@ -1196,7 +1210,7 @@
       ]
     },
     {
-      "id": 82,
+      "id": 84,
       "title": "Improved biorepository to support sickle cell disease genomics and clinical research: A practical approach to link patient data and biospecimens from Muhimbili Sickle Cell Program, Tanzania",
       "year": 2023,
       "doi": "10.1101/2023.01.06.23284272",
@@ -1205,7 +1219,7 @@
       ]
     },
     {
-      "id": 83,
+      "id": 85,
       "title": "Impact of differentiated service delivery models on retention in HIV care and viral suppression among people living with HIV in sub-Saharan Africa: A systematic review and meta-analysis of randomised controlled trials.",
       "year": 2023,
       "doi": "10.1002/rmv.2479",
@@ -1215,7 +1229,7 @@
       ]
     },
     {
-      "id": 84,
+      "id": 86,
       "title": "High viral suppression and detection of dolutegravir-resistance associated mutations in treatment-experienced Tanzanian adults living with HIV-1 in Dar es Salaam",
       "year": 2023,
       "doi": "10.1038/s41598-023-47795-1",
@@ -1227,7 +1241,7 @@
       ]
     },
     {
-      "id": 85,
+      "id": 87,
       "title": "Genetic regulation of fetal hemoglobin across global populations",
       "year": 2023,
       "doi": "10.1101/2023.03.24.23287659",
@@ -1236,7 +1250,7 @@
       ]
     },
     {
-      "id": 86,
+      "id": 88,
       "title": "Factors Associated with Viral Load Suppression and Indicators of Stigma among People Living with HIV in Dar es Salaam Tertiary Hospitals, Tanzania",
       "year": 2023,
       "doi": "10.3390/microbiolres14020050",
@@ -1248,7 +1262,7 @@
       ]
     },
     {
-      "id": 87,
+      "id": 89,
       "title": "Editorial: Building capacity for sickle cell disease research and healthcare",
       "year": 2023,
       "doi": "10.3389/fgene.2023.1226589",
@@ -1257,7 +1271,7 @@
       ]
     },
     {
-      "id": 88,
+      "id": 90,
       "title": "Development of the sickle Pan-African research consortium registry in Tanzania: opportunity to harness data science for sickle cell disease",
       "year": 2023,
       "doi": "10.3389/frhem.2023.1040720",
@@ -1266,7 +1280,7 @@
       ]
     },
     {
-      "id": 89,
+      "id": 91,
       "title": "Clinical manifestations and mortality among hospitalized COVID-19 patients in Tanzania, 2021-2022.",
       "year": 2023,
       "doi": "10.1101/2023.07.13.23292643",
@@ -1275,7 +1289,7 @@
       ]
     },
     {
-      "id": 90,
+      "id": 92,
       "title": "Antibiotic Utilisation Patterns in Tanzania: A Retrospective Longitudinal Study Comparing Pre- and Post-COVID-19 Pandemic Using Tanzania Medicines and Medical Devices Authority Data",
       "year": 2023,
       "doi": "10.1101/2023.11.27.23299060",
@@ -1286,7 +1300,7 @@
       ]
     },
     {
-      "id": 91,
+      "id": 93,
       "title": "A Four Years Longitudinal Study of Childhood Vaccination Trends and Supply Chain Resilience in Tanzania amid COVID-19 Pandemic",
       "year": 2023,
       "doi": "10.21203/rs.3.rs-3772958/v2",
@@ -1296,7 +1310,7 @@
       ]
     },
     {
-      "id": 92,
+      "id": 94,
       "title": "A Four Years Longitudinal Study of Childhood Vaccination Trends and Supply Chain Resilience in Tanzania amid COVID-19 Pandemic",
       "year": 2023,
       "doi": "10.21203/rs.3.rs-3772958/v1",
@@ -1306,7 +1320,7 @@
       ]
     },
     {
-      "id": 93,
+      "id": 95,
       "title": "Timing for Foetal Haemoglobin Interventions for Babies with Sickle Cell Disease; Prospective Study on Rate and Pattern of Foetal Haemoglobin Decline in Newborns in Tanzania",
       "year": 2022,
       "doi": "10.2139/ssrn.4178062",
@@ -1316,7 +1330,7 @@
       ]
     },
     {
-      "id": 94,
+      "id": 96,
       "title": "Seasonality and Annual Utilization Patterns of Antibacterials at Muhimbili National Hospital, Dar es Salaam, Tanzania: A 2015 Monthly Survey",
       "year": 2022,
       "doi": "10.3389/fitd.2021.768842",
@@ -1326,7 +1340,7 @@
       ]
     },
     {
-      "id": 95,
+      "id": 97,
       "title": "Nasopharyngeal Carriage and Antibiogram of Pneumococcal and Other Bacterial Pathogens from Children with Sickle Cell Disease in Tanzania",
       "year": 2022,
       "doi": "10.2147/idr.s367873",
@@ -1335,7 +1349,7 @@
       ]
     },
     {
-      "id": 96,
+      "id": 98,
       "title": "Microbiological Quality of Selected Local and Imported Non-Sterile Pharmaceutical Products in Dar es Salaam, Tanzania",
       "year": 2022,
       "doi": "10.2147/idr.s355331",
@@ -1344,7 +1358,7 @@
       ]
     },
     {
-      "id": 97,
+      "id": 99,
       "title": "Magnitude of Extended-Spectrum Beta-Lactamase-Producing Gram-Negative and Beta-Lactamase-Producing Gram-Positive Pathogens Isolated from Patients in Dar es Salaam, Tanzania: A Cross-Sectional Study",
       "year": 2022,
       "doi": "10.7759/cureus.24451",
@@ -1353,7 +1367,7 @@
       ]
     },
     {
-      "id": 98,
+      "id": 100,
       "title": "Isolation Frequency of Fluconazole-Resistant Candida Species From Cockroaches: A Cross-Sectional Study From a National Hospital in Dar es Salaam, Tanzania",
       "year": 2022,
       "doi": "10.7759/cureus.24412",
@@ -1362,7 +1376,7 @@
       ]
     },
     {
-      "id": 99,
+      "id": 101,
       "title": "Hematological and Biochemical Reference Ranges for the Population with Sickle Cell Disease at Steady State in Tanzania",
       "year": 2022,
       "doi": "10.3390/hemato3010007",
@@ -1371,7 +1385,7 @@
       ]
     },
     {
-      "id": 100,
+      "id": 102,
       "title": "Hematological and Biochemical Reference Ranges for Population With Sickle Cell Disease at Steady-State in Tanzania",
       "year": 2022,
       "doi": "10.20944/preprints202112.0207.v2",
@@ -1380,7 +1394,7 @@
       ]
     },
     {
-      "id": 101,
+      "id": 103,
       "title": "HIV and SARS-CoV-2: the interplay of two wicked problems",
       "year": 2022,
       "doi": "10.1136/bmjgh-2022-009105",
@@ -1389,7 +1403,7 @@
       ]
     },
     {
-      "id": 102,
+      "id": 104,
       "title": "Factors associated with viral load suppression and indicators of stigma among people living with HIV in Dar es Salaam tertiary hospitals, Tanzania",
       "year": 2022,
       "doi": "10.1101/2022.09.02.22279535",
@@ -1401,7 +1415,7 @@
       ]
     },
     {
-      "id": 103,
+      "id": 105,
       "title": "Exploring the mechanisms behind HIV drug resistance in sub-Saharan Africa: conceptual mapping of a complex adaptive system based on multi-disciplinary expert insights",
       "year": 2022,
       "doi": "10.1186/s12889-022-12738-4",
@@ -1411,7 +1425,7 @@
       ]
     },
     {
-      "id": 104,
+      "id": 106,
       "title": "Establishing a database for sickle cell disease patient mapping and survival tracking: The sickle pan-african research consortium Nigeria example",
       "year": 2022,
       "doi": "10.3389/fgene.2022.1041462",
@@ -1420,7 +1434,7 @@
       ]
     },
     {
-      "id": 105,
+      "id": 107,
       "title": "Antimicrobial activity and brine shrimp toxicity of propolis collected from various regions of Tanzania",
       "year": 2022,
       "doi": "10.31254/phyto.2022.11409",
@@ -1429,7 +1443,7 @@
       ]
     },
     {
-      "id": 106,
+      "id": 108,
       "title": "Adherence to Antiretroviral Therapy by Medication Possession Ratio and Virological Suppression among Adolescents and Young Adults Living with HIV in Dar es Salaam, Tanzania",
       "year": 2022,
       "doi": "10.3390/tropicalmed7040052",
@@ -1440,7 +1454,7 @@
       ]
     },
     {
-      "id": 107,
+      "id": 109,
       "title": "Adherence to Antiretroviral Therapy and Associated Factors Among People Living With HIV Following the Introduction of Dolutegravir Based Regimens in Dar es Salaam, Tanzania",
       "year": 2022,
       "doi": "10.1177/23259582221084543",
@@ -1452,7 +1466,7 @@
       ]
     },
     {
-      "id": 108,
+      "id": 110,
       "title": "Adherence to Antiretroviral Therapy Among HIV-Infected Clients Attending Opioid Treatment Program Clinics in Dar es Salaam, Tanzania",
       "year": 2022,
       "doi": "10.7759/cureus.25522",
@@ -1463,7 +1477,7 @@
       ]
     },
     {
-      "id": 109,
+      "id": 111,
       "title": "Utilization of Pneumococcal Vaccine and Penicillin Prophylaxis in Sickle Cell Disease in Three African Countries: Assessment among Healthcare Providers in SickleInAfrica",
       "year": 2021,
       "doi": "10.1080/03630269.2021.1954943",
@@ -1472,14 +1486,14 @@
       ]
     },
     {
-      "id": 110,
+      "id": 112,
       "title": "Utilization Trends of Antiviral and Antifungal Agents for Human Systemic Use in Tanzania From 2010 to 2017 Using the World Health Organization Collaborating Centre for Drug Statistics Methodology",
       "year": 2021,
       "doi": "10.3389/fitd.2021.723991",
       "topics": []
     },
     {
-      "id": 111,
+      "id": 113,
       "title": "Sickle cell disease clinical phenotypes in Nigeria: A preliminary analysis of the Sickle Pan Africa Research Consortium Nigeria database (vol 84, 202438, 2020)",
       "year": 2021,
       "doi": "10.1016/j.bcmd.2020.102480",
@@ -1488,21 +1502,21 @@
       ]
     },
     {
-      "id": 112,
+      "id": 114,
       "title": "Prevalence of urinary tract infections and antibiogram of uropathogens isolated from children under five attending Bagamoyo District Hospital in Tanzania: A cross-sectional study [version 1; peer review: 1 not approved]",
       "year": 2021,
       "doi": "10.12688/f1000research.52652.1",
       "topics": []
     },
     {
-      "id": 113,
+      "id": 115,
       "title": "Predictors of electronic health management information system for improving the quality of care for women and people with disabilities",
       "year": 2021,
       "doi": "10.1177/0266666920947147",
       "topics": []
     },
     {
-      "id": 114,
+      "id": 116,
       "title": "National Antibiotics Utilization Trends for Human Use in Tanzania from 2010 to 2016 Inferred from Tanzania Medicines and Medical Devices Authority Importation Data.",
       "year": 2021,
       "doi": "10.3390/antibiotics10101249",
@@ -1511,7 +1525,7 @@
       ]
     },
     {
-      "id": 115,
+      "id": 117,
       "title": "National Antibiotics Utilization Trends for Human Use in Tanzania from 2010 to 2016 Inferred from Tanzania Medicines and Medical Devices Authority Importation Data",
       "year": 2021,
       "doi": "10.20944/preprints202108.0263.v1",
@@ -1520,7 +1534,7 @@
       ]
     },
     {
-      "id": 116,
+      "id": 118,
       "title": "Identifying mechanisms behind HIV drug resistance in Sub-Saharan Africa: a systems approach",
       "year": 2021,
       "doi": "10.21203/rs.3.rs-764469/v1",
@@ -1530,7 +1544,7 @@
       ]
     },
     {
-      "id": 117,
+      "id": 119,
       "title": "Hematological and Biochemical Reference Ranges for Population With Sickle Cell Disease at Steady-State in Tanzania",
       "year": 2021,
       "doi": "10.20944/preprints202112.0207.v1",
@@ -1539,7 +1553,7 @@
       ]
     },
     {
-      "id": 118,
+      "id": 120,
       "title": "Factors Associated with HIV Drug Resistance in Dar es Salaam, Tanzania: Analysis of a Complex Adaptive System",
       "year": 2021,
       "doi": "10.3390/pathogens10121535",
@@ -1550,7 +1564,7 @@
       ]
     },
     {
-      "id": 119,
+      "id": 121,
       "title": "Development of HIV Drug Resistance in a Cohort of Adults on First-Line Antiretroviral Therapy in Tanzania during the Stavudine Era",
       "year": 2021,
       "doi": "10.3390/microbiolres12040062",
@@ -1561,21 +1575,21 @@
       ]
     },
     {
-      "id": 120,
+      "id": 122,
       "title": "Consumption Trends of Antibiotic for Veterinary Use in Tanzania: A Longitudinal Retrospective Survey From 2010-2017",
       "year": 2021,
       "doi": "10.3389/fitd.2021.694082",
       "topics": []
     },
     {
-      "id": 121,
+      "id": 123,
       "title": "Comparison of Common Adverse Neonatal Outcomes Among Preterm and Term Infants at the National Referral Hospital in Tanzania: A Case-Control Study",
       "year": 2021,
       "doi": "10.21203/rs.3.rs-613224/v1",
       "topics": []
     },
     {
-      "id": 122,
+      "id": 124,
       "title": "A Baseline Evaluation of Bioinformatics Capacity in Tanzania Reveals Areas for Training",
       "year": 2021,
       "doi": "10.3389/feduc.2021.665313",
@@ -1584,7 +1598,7 @@
       ]
     },
     {
-      "id": 123,
+      "id": 125,
       "title": "White Matter Integrity in Tanzanian Children With Sickle Cell Anemia A Diffusion Tensor Imaging Study",
       "year": 2020,
       "doi": "10.1161/strokeaha.119.027097",
@@ -1593,14 +1607,14 @@
       ]
     },
     {
-      "id": 124,
+      "id": 126,
       "title": "SickleInAfrica",
       "year": 2020,
       "doi": "10.1016/s2352-3026(20)30006-5",
       "topics": []
     },
     {
-      "id": 125,
+      "id": 127,
       "title": "Sickle cell disease clinical phenotypes in Nigeria: A preliminary analysis of the Sickle Pan Africa Research Consortium Nigeria database",
       "year": 2020,
       "doi": "10.1016/j.bcmd.2020.102438",
@@ -1609,21 +1623,21 @@
       ]
     },
     {
-      "id": 126,
+      "id": 128,
       "title": "Pharmacists’ knowledge attitude and practice regarding the dispensing of antibiotics without prescription in Tanzania: an explorative cross-sectional study",
       "year": 2020,
       "doi": "10.21203/rs.2.17343/v2",
       "topics": []
     },
     {
-      "id": 127,
+      "id": 129,
       "title": "Pharmacists’ Knowledge, Attitude and Practice Regarding the Dispensing of Antibiotics without Prescription in Tanzania: An Explorative Cross-Sectional Study",
       "year": 2020,
       "doi": "10.3390/pharmacy8040238",
       "topics": []
     },
     {
-      "id": 128,
+      "id": 130,
       "title": "Patterns and patient factors associated with loss to follow-up in the Muhimbili sickle cell cohort, Tanzania",
       "year": 2020,
       "doi": "10.21203/rs.3.rs-16167/v3",
@@ -1633,7 +1647,7 @@
       ]
     },
     {
-      "id": 129,
+      "id": 131,
       "title": "Identifying genetic variants and pathways associated with extreme levels of fetal hemoglobin in sickle cell disease in Tanzania",
       "year": 2020,
       "doi": "10.1186/s12881-020-01059-1",
@@ -1643,7 +1657,7 @@
       ]
     },
     {
-      "id": 130,
+      "id": 132,
       "title": "Identifying genetic variants and pathways associated with extreme levels of fetal hemoglobin in Sickle Cell Disease in Tanzania.",
       "year": 2020,
       "doi": "10.21203/rs.2.22041/v3",
@@ -1653,7 +1667,7 @@
       ]
     },
     {
-      "id": 131,
+      "id": 133,
       "title": "Identifying genetic variants and pathways associated with extreme levels of fetal hemoglobin in Sickle Cell Disease in Tanzania.",
       "year": 2020,
       "doi": "10.21203/rs.2.22041/v2",
@@ -1663,7 +1677,7 @@
       ]
     },
     {
-      "id": 132,
+      "id": 134,
       "title": "F cell numbers are associated with an X-linked genetic polymorphism and correlate with haematological parameters in patients with sickle cell disease",
       "year": 2020,
       "doi": "10.1111/bjh.17102",
@@ -1672,14 +1686,14 @@
       ]
     },
     {
-      "id": 133,
+      "id": 135,
       "title": "Effects of lemon decoction on malaria parasite clearance and selected hematological parameters in Plasmodium berghei ANKA infected mice",
       "year": 2020,
       "doi": "10.1186/s12906-020-2820-1",
       "topics": []
     },
     {
-      "id": 134,
+      "id": 136,
       "title": "Development of HIV drug resistance in a cohort of adults on first-line antiretroviral therapy in Tanzania during the stavudine era",
       "year": 2020,
       "doi": "10.21203/rs.3.rs-110477/v1",
@@ -1690,7 +1704,7 @@
       ]
     },
     {
-      "id": 135,
+      "id": 137,
       "title": "Cerebral Infarcts and Vasculopathy in Tanzanian Children With Sickle Cell Anemia",
       "year": 2020,
       "doi": "10.1016/j.pediatrneurol.2019.12.008",
@@ -1699,7 +1713,7 @@
       ]
     },
     {
-      "id": 136,
+      "id": 138,
       "title": "Baseline Evaluation of Bioinformatics Capacity in Tanzania",
       "year": 2020,
       "doi": "10.21203/rs.3.rs-112131/v1",
@@ -1708,7 +1722,7 @@
       ]
     },
     {
-      "id": 137,
+      "id": 139,
       "title": "Assessment of Implementation of Antimicrobial Resistance Surveillance and Antimicrobial Stewardship Programs in Tanzanian Health Facilities a Year After Launch of the National Action Plan",
       "year": 2020,
       "doi": "10.3389/fpubh.2020.00454",
@@ -1717,7 +1731,7 @@
       ]
     },
     {
-      "id": 138,
+      "id": 140,
       "title": "Adherence patterns among patients receiving healthcare services in the Muhimbili Sickle Cell Cohort, Tanzania",
       "year": 2020,
       "doi": "10.21203/rs.3.rs-16167/v1",
@@ -1726,7 +1740,7 @@
       ]
     },
     {
-      "id": 139,
+      "id": 141,
       "title": "Utilization patterns of malaria chemoprophylaxis among Tanzanian children attending sickle cell clinic in Dar es Salaam tertiary hospitals",
       "year": 2019,
       "doi": "10.1186/s12936-019-3029-y",
@@ -1736,7 +1750,7 @@
       ]
     },
     {
-      "id": 140,
+      "id": 142,
       "title": "The Sickle Cell Disease Ontology: enabling universal sickle cell-based knowledge representation",
       "year": 2019,
       "doi": "10.1093/database/baz118",
@@ -1745,35 +1759,35 @@
       ]
     },
     {
-      "id": 141,
+      "id": 143,
       "title": "Pharmacists’ knowledge attitude and practice regarding the dispensing of antibiotics without prescription in Tanzania: an explorative cross-sectional study",
       "year": 2019,
       "doi": "10.21203/rs.2.17343/v1",
       "topics": []
     },
     {
-      "id": 142,
+      "id": 144,
       "title": "Pharmacists’ Knowledge Attitude and Practice Regarding the Dispensing of Antibiotics without Prescription in Tanzania: An Explorative Cross-Sectional Study",
       "year": 2019,
       "doi": "10.20944/preprints201911.0077.v1",
       "topics": []
     },
     {
-      "id": 143,
+      "id": 145,
       "title": "Pharmaceuticals imports in Tanzania: Overview of private sector market size, share, growth and projected trends to 2021",
       "year": 2019,
       "doi": "10.1371/journal.pone.0220701",
       "topics": []
     },
     {
-      "id": 144,
+      "id": 146,
       "title": "ICTs and development in developing countries: A systematic review of reviews",
       "year": 2019,
       "doi": "10.1002/isd2.12060",
       "topics": []
     },
     {
-      "id": 145,
+      "id": 147,
       "title": "Establishing a Multi-Country Sickle Cell Disease Registry in Africa: Ethical Considerations",
       "year": 2019,
       "doi": "10.3389/fgene.2019.00943",
@@ -1782,7 +1796,7 @@
       ]
     },
     {
-      "id": 146,
+      "id": 148,
       "title": "A qualitative study exploring basis for antibiotics prescription without microbiological investigations, Dar es Salaam Tanzania",
       "year": 2019,
       "doi": "10.21203/rs.2.17566/v1",
@@ -1791,7 +1805,7 @@
       ]
     },
     {
-      "id": 147,
+      "id": 149,
       "title": "g(HbF) : a genetic model of fetal hemoglobin in sickle cell disease",
       "year": 2018,
       "doi": "10.1182/bloodadvances.2017009811",
@@ -1801,7 +1815,7 @@
       ]
     },
     {
-      "id": 148,
+      "id": 150,
       "title": "Predictors of non adherence to antiretroviral therapy at an urban HIV care and treatment center in Tanzania",
       "year": 2018,
       "doi": "10.2147/dhps.s143178",
@@ -1811,7 +1825,7 @@
       ]
     },
     {
-      "id": 149,
+      "id": 151,
       "title": "Possible Risk Factors for Severe Anemia in Hospitalized Sickle Cell Patients at Muhimbili National Hospital, Tanzania: Protocol for a Cross-Sectional Study",
       "year": 2018,
       "doi": "10.2196/resprot.7349",
@@ -1821,7 +1835,7 @@
       ]
     },
     {
-      "id": 150,
+      "id": 152,
       "title": "A ten year review of the sickle cell program in Muhimbili National Hospital, Tanzania",
       "year": 2018,
       "doi": "10.1186/s12878-018-0125-0",
@@ -1831,7 +1845,7 @@
       ]
     },
     {
-      "id": 151,
+      "id": 153,
       "title": "A common molecular signature of patients with sickle cell disease revealed by microarray meta-analysis and a genome-wide association study",
       "year": 2018,
       "doi": "10.1371/journal.pone.0199461",
@@ -1840,14 +1854,14 @@
       ]
     },
     {
-      "id": 152,
+      "id": 154,
       "title": "Research growth and citation impact of Tanzanian scholars: A 24 years scientometric study",
       "year": 2017,
       "doi": "10.5897/ijlis2017.0786",
       "topics": []
     },
     {
-      "id": 153,
+      "id": 155,
       "title": "Possible Risk Factors for Severe Anemia in Hospitalized Sickle Cell Patients at Muhimbili National Hospital, Tanzania: Protocol for a Cross-Sectional Study (Preprint)",
       "year": 2017,
       "doi": "10.2196/preprints.7349",
@@ -1857,14 +1871,14 @@
       ]
     },
     {
-      "id": 154,
+      "id": 156,
       "title": "ONLINE VISIBILITY OF PHARMACY RESEARCH IN TANZANIA: A SCIENTOMETRIC STUDY",
       "year": 2017,
       "doi": "10.22159/ijpps.2017v9i9.19371",
       "topics": []
     },
     {
-      "id": 155,
+      "id": 157,
       "title": "Exploring the value and acceptability of peer support in the process of improving adherence to HIV antiretroviral drugs in Tanzania, Dar-es-Salaam",
       "year": 2017,
       "doi": "10.11116/tdi2017.1.2",
@@ -1874,14 +1888,14 @@
       ]
     },
     {
-      "id": 156,
+      "id": 158,
       "title": "Antimicrobial susceptibility patterns of Staphylococcus aureus and coagulase negative staphylococci isolated from humans in Nairobi, Kenya",
       "year": 2017,
       "doi": "10.5897/ajmr2017.8481",
       "topics": []
     },
     {
-      "id": 157,
+      "id": 159,
       "title": "Proceedings of a Sickle Cell Disease Ontology workshop - Towards the first comprehensive ontology for Sickle Cell Disease",
       "year": 2016,
       "doi": "10.1016/j.atg.2016.03.005",
@@ -1890,7 +1904,7 @@
       ]
     },
     {
-      "id": 158,
+      "id": 160,
       "title": "Larvicidal activity of essential oils from spices sold at Kariakoo market in Dar es Salaam, Tanzania, against Anopheles gambiae Giles ss and Culex quinquefasciatus Say",
       "year": 2016,
       "doi": "10.5455/spatula.20160613034220",
@@ -1899,7 +1913,7 @@
       ]
     },
     {
-      "id": 159,
+      "id": 161,
       "title": "H3ABioNet, a sustainable pan-African bioinformatics network for human heredity and health in Africa",
       "year": 2016,
       "doi": "10.1101/gr.196295.115",
@@ -1908,7 +1922,7 @@
       ]
     },
     {
-      "id": 160,
+      "id": 162,
       "title": "Pharmacy refill adherence outperforms self-reported methods in predicting HIV therapy outcome in resource-limited settings",
       "year": 2014,
       "doi": "10.1186/1471-2458-14-1035",
@@ -1918,7 +1932,7 @@
       ]
     },
     {
-      "id": 161,
+      "id": 163,
       "title": "HIV-1 fitness landscape models for indinavir treatment pressure using observed evolution in longitudinal sequence data are predictive for treatment failure",
       "year": 2013,
       "doi": "10.1016/j.meegid.2013.03.014",
@@ -1927,7 +1941,7 @@
       ]
     },
     {
-      "id": 162,
+      "id": 164,
       "title": "Gender differences in HIV disease progression and treatment outcomes among HIV patients one year after starting antiretroviral treatment (ART) in Dar es Salaam, Tanzania",
       "year": 2013,
       "doi": "10.1186/1471-2458-13-38",
@@ -1938,28 +1952,28 @@
       ]
     },
     {
-      "id": 163,
+      "id": 165,
       "title": "Prevention of tumor cell reimplantation during transurethral resection: the in-vitro antiadhesive and cytotoxic properties of an irrigant containing polyethylene glycol 400",
       "year": 2010,
       "doi": "10.1097/cad.0b013e32833a148d",
       "topics": []
     },
     {
-      "id": 164,
+      "id": 166,
       "title": "A collaborative environment allowing clinical investigations on integrated biomedical databases.",
       "year": 2009,
       "doi": "",
       "topics": []
     },
     {
-      "id": 165,
+      "id": 167,
       "title": "A Collaborative Environment Allowing Clinical Investigations on Integrated Biomedical Databases",
       "year": 2009,
       "doi": "10.3233/978-1-60750-027-8-51",
       "topics": []
     },
     {
-      "id": 166,
+      "id": 168,
       "title": "Modelling the HIV fitness landscape under indinavir treatment pressure using observed",
       "year": 2008,
       "doi": "",
@@ -1968,7 +1982,7 @@
       ]
     },
     {
-      "id": 167,
+      "id": 169,
       "title": "Mapping Digital and Multi-Omics Evidence on Stress and Cardiometabolic Health Trajectories Among Women in Sub-Saharan Africa: A Scoping Review Protocol",
       "year": null,
       "doi": "10.20944/preprints202607.0086.v1",
