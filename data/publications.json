@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T19:15:58.940799+00:00",
+  "generated_at": "2026-12-21T10:35:08.221298+00:00",
   "orcid": "0000-0002-6574-5308",
   "scope_note": "Records linked to the ORCID iD in ORCID, Crossref, or PubMed; not a definitive bibliography.",
   "source_record_counts_before_deduplication": {
-    "ORCID": 163,
+    "ORCID": 164,
     "Crossref": 79,
     "PubMed": 31
   },
-  "unique_record_count": 169,
+  "unique_record_count": 170,
   "top_title_terms": [
     {
       "term": "sickle cell disease",
@@ -950,6 +950,19 @@
       "type": "preprint",
       "sources": [
         "Crossref",
+        "ORCID"
+      ]
+    },
+    {
+      "title": "Beyond the h-index: ranking Tanzanian scholars and mapping their collaboration over 35 years – dataset",
+      "year": 2026,
+      "journal": "Zenodo",
+      "doi": "10.5281/zenodo.25209146",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25209146",
+      "authors": [],
+      "type": "data-set",
+      "sources": [
         "ORCID"
       ]
     },
